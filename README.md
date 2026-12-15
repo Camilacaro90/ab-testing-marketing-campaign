@@ -1,4 +1,5 @@
 # Evaluación de Campaña Publicitaria mediante A/B Testing
+Para mejor visualización: https://www.kaggle.com/code/cami123111/evaluaci-n-de-campa-a-publicitaria-mediante-a-b
 
 Análisis estadístico y de negocio en Python para evaluar el impacto real de una campaña publicitaria digital (`ad`) frente a un grupo de control (`psa`) sobre una muestra de **588.101 usuarios**.
 
